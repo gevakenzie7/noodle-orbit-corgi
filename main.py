@@ -1,5 +1,8 @@
 """Noodle Orbit: hand in one 1024x1024 picture.
 
+The gag is zero gravity itself: the ramen orbits the helmet like a
+Saturn ring while one runaway strand curls back at the corgi's nose.
+
 The program verifies entry.jpg is a whole JPEG of exactly 1024x1024
 pixels under the 1 MiB gate, then writes it to /output/entry.png
 (MAKEFUN_OUTPUT_DIR stands in for /output outside the grader).
